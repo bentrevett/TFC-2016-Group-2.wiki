@@ -10,5 +10,5 @@
 ###getXAcc, getYAcc, GetZAcc
 * gets the value from the accelerometer
 * divide 4096 as that is counts/g in 2g mode (the highest accuracy), taken from the [datasheet](http://www.farnell.com/datasheets/1934982.pdf)
-*multiply 9.81 as Earth's gravitational constant
-*minus bias as we only want flat values
+* multiply 9.81 as Earth's gravitational constant
+* minus bias as we only want flat values
