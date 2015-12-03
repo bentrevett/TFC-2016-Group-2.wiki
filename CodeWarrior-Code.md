@@ -10,6 +10,11 @@ Here is the CodeWarrior Code for the TFC 2016 Group 2 project.
 * [[line detection double|linedetectiondouble]] - handles edge detection
 * [[main|main]] - main body of program 
 * [[probability|probability]] - finds the probability that detected lines are actual track lines
-* [[servo mapping|servomapping]] - accurately maps servo ???
-* 
+* [[servo mapping|servomapping]] - accurately maps steering to servo ???
+* [[speed control|speedcontrol]] - uses PWM on changes in speed ???
+* [[speed sensor|speedsensor]] - uses hall effect sensors to measure speed
+* [[steering control|steeringcontrol]] - converts distance from centre of track into servo position
+* [[target speed control|targetspeedcontrol]] - used to control target speed
+
+
 
