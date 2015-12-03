@@ -13,7 +13,7 @@ This wiki is for the documentation of the TFC 2016 Group 2 project.
 * test new board
 
 #DOCUMENTATION TO-DO (2/12/15)
-*active differential
+* active differential
 * auto exposure 
 * edge detection 
 * i2c 
